@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\estudos\\01-variaveis\\01-variaveis.csproj",
+      "projectUniqueName": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\primeiros-passos-csharp\\01-variaveis\\01-variaveis.csproj",
       "projectName": "01-variaveis",
-      "projectPath": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\estudos\\01-variaveis\\01-variaveis.csproj",
+      "projectPath": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\primeiros-passos-csharp\\01-variaveis\\01-variaveis.csproj",
       "packagesPath": "C:\\Users\\Sergio\\.nuget\\packages\\",
-      "outputPath": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\estudos\\01-variaveis\\obj\\",
+      "outputPath": "C:\\SergioMonich\\projetosPessoais\\CSHARP\\primeiros-passos-csharp\\01-variaveis\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\Sergio\\AppData\\Roaming\\NuGet\\NuGet.Config"
