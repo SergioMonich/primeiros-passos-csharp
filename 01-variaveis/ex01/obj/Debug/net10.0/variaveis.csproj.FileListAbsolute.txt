@@ -1,0 +1,14 @@
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.GeneratedMSBuildEditorConfig.editorconfig
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.AssemblyInfoInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.AssemblyInfo.cs
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.csproj.CoreCompileInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\bin\Debug\net10.0\variaveis.exe
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\bin\Debug\net10.0\variaveis.deps.json
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\bin\Debug\net10.0\variaveis.runtimeconfig.json
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\bin\Debug\net10.0\variaveis.dll
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\bin\Debug\net10.0\variaveis.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.dll
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\refint\variaveis.dll
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\variaveis.genruntimeconfig.cache
+C:\SergioMonich\projetosPessoais\CSHARP\estudos\01-variaveis\ex01\obj\Debug\net10.0\ref\variaveis.dll
