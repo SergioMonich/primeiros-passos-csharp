@@ -1,27 +1,26 @@
 
 /*
  * Autor: Sergio Monich
- * Data: 19/12/2026
+ * Data: 20/12/2026
  * Linguagem: C#
- * Objetivo: Declarar variáveis para armazenar informações de um produto e apresentar os dados no console
+ * Objetivo: simular o cadastro e a apresentação de clientes em um sistema de gestão empresarial
  * Conceitos aplicados:
- * - Declaração de variáveis
  * - Tipos de dados
  * - Interpolação de strings
- * - Saída de dados no console
  * - Classes e objetos
- * Em C#, a convenção é utilizar PascalCase para propriedades públicas.
- * Elemento       | Convenção  | Exemplo
- * Classe	      | PascalCase | Product
- * Propriedade    | PascalCase | ProductName
- * Método	      | PascalCase | CalculatePrice()
- * Variável local |	camelCase  | productName
- * Parâmetro	  | camelCase  | productPrice
- * Campo privado  |	_camelCase | _productPrice
- * Constante	  | PascalCase | MaximumDiscount
+ * - Instanciação de objetos
+ * - Construtores
+ * - Encapsulamento
+ * - Modificadores de acesso
+ * - Membros estáticos
+ * - Propriedades calculadas
+ * - Identificador autoincrementável
+ * - Estruturas condicionais
+ * - Operadores lógicos
+ * - Validação estrutural de CPF
+ * - Formatação de CPF e datas
+ * - Early Return
 */
-
-using System.Dynamic;
 
 namespace ex02;
 
@@ -29,11 +28,43 @@ class Client
 {
     private static int _nextId = 1; // Variavel acumuladora que será usada no construtor
 
-    public int IdClient {get;} //Como queremos que o identificador seja gerado automaticamente, removemos o set. Assim, o identificador poderá ser consultado, mas não poderá ser alterado externamente
+    public int Id {get;} //Como queremos que o identificador seja gerado automaticamente, removemos o set. Assim, o identificador poderá ser consultado, mas não poderá ser alterado externamente
     public string Name {get; set;} = "";
-    public string CPF {get; set;} = "";
-    public string Birth {get; set;} = "";
-    public string CityEstate {get; set;} = "";
+    public string Cpf {get; set;} = "";
+    // Tratamento de erros (estrutural, nao verificador) ao informar o CPF, com mascara para apresentar o CPF formatado.
+    public string FormattedCpf
+    {
+        
+        get
+        {
+
+            if (string.IsNullOrWhiteSpace(Cpf))
+            {
+                
+                return "CPF nao informado!";
+
+            }
+
+            if (Cpf.Length != 11 || !Cpf.All(char.IsAsciiDigit))
+            {
+                
+                return "CPF inválido!";
+
+            }
+
+            return Cpf.Insert(3, ".")
+            .Insert(7, ".")
+            .Insert(11, "-");
+
+        }
+        
+    }
+        
+    public DateOnly BirthDate {get; set;}
+    // Mascara para apresentar data no formato BR
+    public string FormattedBirthDate =>
+        BirthDate.ToString("dd/MM/yyyy");
+    public string CityState {get; set;} = "";
     public decimal CreditLimit {get; set;}
     public bool IsActive;
     
@@ -41,7 +72,7 @@ class Client
     public Client()
     {
         
-        IdClient = _nextId++;
+        Id = _nextId++;
 
     }
 
