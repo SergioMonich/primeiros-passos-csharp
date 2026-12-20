@@ -1,0 +1,15 @@
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\bin\Debug\net10.0\ex03.exe
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\bin\Debug\net10.0\ex03.deps.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\bin\Debug\net10.0\ex03.runtimeconfig.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\bin\Debug\net10.0\ex03.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\bin\Debug\net10.0\ex03.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.GeneratedMSBuildEditorConfig.editorconfig
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.AssemblyInfoInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.AssemblyInfo.cs
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.csproj.CoreCompileInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.sourcelink.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\refint\ex03.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ex03.genruntimeconfig.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\01-variaveis\ex03\obj\Debug\net10.0\ref\ex03.dll

@@ -1,6 +1,4 @@
-
-/*
- * Autor: Sergio Monich
+/* * Autor: Sergio Monich
  * Data: 20/12/2026
  * Linguagem: C#
  * Objetivo: simular o cadastro e a apresentação de clientes em um sistema de gestão empresarial
