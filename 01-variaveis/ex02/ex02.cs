@@ -2,6 +2,17 @@
  * Autor: Sergio Monich
  * Data: 20/12/2026
  * Linguagem: C#
+ * Exercício 02 — Cadastro de cliente
+ * Crie variáveis para armazenar:
+ * - Nome completo
+ * - CPF
+ * - Idade
+ * - Cidade
+ * - Estado
+ * - Limite de crédito
+ * - Situação cadastral
+ * Apresente os dados utilizando interpolação de strings ($)
+ * Desafio: reflita sobre por que o CPF deve ser armazenado como string
  * Objetivo: simular o cadastro e a apresentação de clientes em um sistema de gestão empresarial
  * Conceitos aplicados:
  * - Tipos de dados
@@ -88,43 +99,43 @@ class Program
         Console.WriteLine(); // Para inserir uma linha vazia podemos usar também \n\n
         Console.WriteLine
         (
-            $"CODIGO CLIENTE: {client1.Id}\n" +
-            $"NOME:  {client1.Name}\n" + 
-            $"CPF: {client1.FormattedCpf}\n" +
-            $"DATA DE NASCIMENTO: {client1.FormattedBirthDate}\n" +
-            $"CIDADE/ESTADO: {client1.CityState}\n" +
-            $"LIMITE DE CREDITO: R${client1.CreditLimit:C2}"
+            $"CODIGO CLIENTE.......: {client1.Id}\n" +
+            $"NOME.................: {client1.Name}\n" + 
+            $"CPF..................: {client1.FormattedCpf}\n" +
+            $"DATA DE NASCIMENTO...: {client1.FormattedBirthDate}\n" +
+            $"CIDADE/ESTADO........: {client1.CityState}\n" +
+            $"LIMITE DE CREDITO....: {client1.CreditLimit:C2}"
         );
         Console.WriteLine();
         Console.WriteLine
         (
-            $"CODIGO CLIENTE: {client2.Id}\n" +
-            $"NOME: {client2.Name}\n" + 
-            $"CPF: {client2.FormattedCpf}\n" +
-            $"DATA DE NASCIMENTO: {client2.FormattedBirthDate} \n" + 
-            $"CIDADE/ESTADO: {client2.CityState}\n" +
-            $"LIMITE DE CREDITO: R${client2.CreditLimit:C2}"
+            $"CODIGO CLIENTE.......: {client2.Id}\n" +
+            $"NOME.................: {client2.Name}\n" + 
+            $"CPF..................: {client2.FormattedCpf}\n" +
+            $"DATA DE NASCIMENTO...: {client2.FormattedBirthDate} \n" + 
+            $"CIDADE/ESTADO........: {client2.CityState}\n" +
+            $"LIMITE DE CREDITO....: {client2.CreditLimit:C2}"
         );
         Console.WriteLine();
         Console.WriteLine
         (
-            $"CODIGO CLIENTE: {client3.Id}\n" +
-            $"NOME: {client3.Name}\n" +
-            $"CPF: {client3.FormattedCpf}\n" +
-            $"DATA DE NASCIMENTO: {client3.FormattedBirthDate}\n" +
-            $"CIDADE/ESTADO: {client3.CityState}\n" +
-            $"LIMITE DE CREDITO: R${client3.CreditLimit:C2}"
+            $"CODIGO CLIENTE.......: {client3.Id}\n" +
+            $"NOME.................: {client3.Name}\n" +
+            $"CPF..................: {client3.FormattedCpf}\n" +
+            $"DATA DE NASCIMENTO...: {client3.FormattedBirthDate}\n" +
+            $"CIDADE/ESTADO........: {client3.CityState}\n" +
+            $"LIMITE DE CREDITO....: {client3.CreditLimit:C2}"
         );
         Console.WriteLine();
         Console.WriteLine
         (
 
-            $"CODIGO CLIENTE: {client4.Id}\n" +
-            $"NOME: {client4.Name}\n" +
-            $"CPF: {client4.FormattedCpf}\n" +
-            $"DATA DE NASCIMENTO: {client4.FormattedBirthDate}\n" +
-            $"CIDADE/ESTADO: {client4.CityState}\n" +
-            $"LIMITE DE CREDITO: R${client4.CreditLimit:C2}"
+            $"CODIGO CLIENTE.......: {client4.Id}\n" +
+            $"NOME.................: {client4.Name}\n" +
+            $"CPF..................: {client4.FormattedCpf}\n" +
+            $"DATA DE NASCIMENTO...: {client4.FormattedBirthDate}\n" +
+            $"CIDADE/ESTADO........: {client4.CityState}\n" +
+            $"LIMITE DE CREDITO....: {client4.CreditLimit:C2}"
 
         );
 

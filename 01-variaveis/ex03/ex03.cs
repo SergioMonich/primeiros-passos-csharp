@@ -2,6 +2,15 @@
  * Autor: Sergio Monich
  * Data: 20/12/2026
  * Linguagem: C#
+ * Exercício 03 — Cadastro de funcionário
+ * Armazene os seguintes dados:
+ * - Matrícula
+ * - Nome
+ * - Cargo
+ * - Salário
+ * - Carga horária semanal
+ * - Funcionário ativo
+ * Apresente uma ficha cadastral organizada no terminal
  * Objetivo: simular o cadastro e a apresentação de funcionários em um sistema de gestão empresarial
  * Conceitos aplicados:
  * - Tipos de dados
@@ -32,64 +41,35 @@ class Program
         CultureInfo.CurrentCulture = new CultureInfo("pt-BR"); //Para garantir a formatação brasileira
         
         // Objetos
-        Worker worker1 = new Worker
-        {
-            
-            Name = "Ana Beatriz Oliveira",
-            Position = "Gerente de loja",
-            Salary = 4800M,
-            Workload = 44
-
-        };
-
-        Worker worker2 = new Worker
-        {
-            
-            Name = "Carlos Eduardo Lima",
-            Position = "Vendedor",
-            Salary = 2100M,
-            Workload = 44
-
-        };
-
-        Worker worker3 = new Worker
-        {
-            
-            Name = "Camila Duarte Nogueira",
-            Position = "Caixa",
-            Salary = 1950M,
-            Workload = 40
-
-        }; 
-
-        Worker worker4 = new Worker
-        {
-            
-            Name = "Lucas Gabriel Pereira",
-            Position = "Estoquista",
-            Salary = 1850M,
-            Workload = 44,
-            IsActive = false
-
-        };
-
-        Worker worker5 = new Worker
-        {
-            
-            Name = "Patricia Almeida Santos",
-            Position = "Auxiliar de limpeza",
-            Salary = 1600M,
-            Workload = 36
-
-        };
+        Worker worker1 = new Worker ("Ana Beatriz Oliverira", "Gerente de Loja", 4800M, 44);
+        Worker worker2 = new Worker ("Carlos Eduardo Lima", "Vendedor", 2100M, 44);
+        Worker worker3 = new Worker ("Camila Duarte Nogueira", "Caixa", 1950M, 40);
+        Worker worker4 = new Worker ("Lucas Gabriel Pereira", "Estoquista", 1980M , 44, false);
+        Worker worker5 = new Worker ("Patricia Almeida Santos", "Auxiliar de Limpeza", 1600M, 36);
 
         // Saídas
-        Console.WriteLine("=== LISTA DE FUNCIONÁRIOS ===\n\n");
+        Console.WriteLine("=== LISTA DE FUNCIONÁRIOS ===\n");
         DisplayWorker(worker1);
         DisplayWorker(worker2);
         DisplayWorker(worker3);
         DisplayWorker(worker4);
         DisplayWorker(worker5);
+
+        Console.WriteLine("=== RESUMO GERENCIAL ===\n");
+        Console.WriteLine
+        (
+
+            $"QUANTIDADE TOTAL DE FUNCIONÁRIOS......: {Worker.TotalWorker}\n" +
+            $"QUANTIDADE DE FUNCIONÁRIOS ATIVOS.....: {Worker.ActiveWorker}\n" +
+            $"QUANTIDADE DE FUNCIONARIOS INATIVOS...: {Worker.NotActiveWorker}\n" +
+            $"FOLHA SALARIAL........................: {Worker.Payroll:C2}\n" +
+            $"MÉDIA SALARIAL........................: {Worker.AverageSalary:C2}\n" + 
+            $"TOTAL DE CARGA HORÁRIA................: {Worker.TotalWorkLoad}\n" +
+            $"MAIOR SALÁRIO.........................: {Worker.BiggestSalary:C2}"
+
+        );
+
+
 
     }
 

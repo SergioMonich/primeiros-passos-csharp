@@ -1,6 +1,17 @@
 /* * Autor: Sergio Monich
  * Data: 20/12/2026
  * Linguagem: C#
+ * Exercício 02 — Cadastro de cliente
+ * Crie variáveis para armazenar:
+ * - Nome completo
+ * - CPF
+ * - Idade
+ * - Cidade
+ * - Estado
+ * - Limite de crédito
+ * - Situação cadastral
+ * Apresente os dados utilizando interpolação de strings ($)
+ * Desafio: reflita sobre por que o CPF deve ser armazenado como string
  * Objetivo: simular o cadastro e a apresentação de clientes em um sistema de gestão empresarial
  * Conceitos aplicados:
  * - Tipos de dados
