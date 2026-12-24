@@ -1,0 +1,15 @@
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\bin\Debug\net10.0\ex05.exe
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\bin\Debug\net10.0\ex05.deps.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\bin\Debug\net10.0\ex05.runtimeconfig.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\bin\Debug\net10.0\ex05.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\bin\Debug\net10.0\ex05.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.GeneratedMSBuildEditorConfig.editorconfig
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.AssemblyInfoInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.AssemblyInfo.cs
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.csproj.CoreCompileInputs.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.sourcelink.json
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\refint\ex05.dll
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.pdb
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ex05.genruntimeconfig.cache
+C:\SergioMonich\projetosPessoais\CSHARP\primeiros-passos-csharp\02-entradaDeDados\ex05\obj\Debug\net10.0\ref\ex05.dll
